@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notifikasi Peminjaman</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px #ddd;
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        .notification {
+            background: #e8f5e9;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            color: #256029;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Notifikasi Peminjaman</h2>
+
+        <div class="notification">
+            <strong>Informasi Peminjaman</strong>
+            <p>Pengajuan peminjaman ruangan berhasil diterima.</p>
+        </div>
+
+        <button onclick="kirimNotifikasi()">
+            Kirim Notifikasi
+        </button>
+    </div>
+
+    <script>
+        function kirimNotifikasi() {
+            alert("Notifikasi peminjaman berhasil dikirim!");
+        }
+    </script>
+
+</body>
+</html>
